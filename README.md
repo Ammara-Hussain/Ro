@@ -10,6 +10,7 @@ https://github.com/user-attachments/assets/65c51312-2453-49eb-a602-9de0bf4c84ca
 
 
 Live-Demo:
+ https://ammara-hussain.github.io/Rock-Paper-Scissor-Game/
 
 ✨ Features
 
@@ -43,13 +44,12 @@ JavaScript (Vanilla JS) → Game logic, DOM updates, event handling
  ┣ 🎵 win.mp3          # Sound for win
  ┣ 🎵 lost.mp3         # Sound for lose
  ┣ 🎵 draw.mp3         # Sound for draw
- ┗ 📷 screenshot.png   # (Optional) Project preview image
 
 ▶️ How to Run
 
 Clone this repository:
 
-git clone https://github.com/your-username/rock-paper-scissors.git
+git clone https://github.com/ammara-hussain/rock-paper-scissors.git
 
 
 Open index.html in your browser.
